@@ -19,3 +19,18 @@ amina = {
     "focus": ["Generative AI", "Quantitative Finance"]
 }
 ```
+
+### 02 / selected projects
+
+<p align="center">
+  <img src="./assets/lsdatasheet.png" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/lastcall.png" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/madav.png" width="100%" />
+</p>
+
