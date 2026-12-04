@@ -20,17 +20,14 @@ amina = {
 }
 ```
 
-### 02 / selected projects
+
+### 02 / projects
 
 <p align="center">
-  <img src="./assets/lsdatasheet.png" width="100%" />
+  <img src="./assets/lsdatasheet.png" width="49%" />
+  <img src="./assets/lastcall.png" width="49%" />
 </p>
 
 <p align="center">
-  <img src="./assets/lastcall.png" width="100%" />
+  <img src="./assets/madav.png" width="49%" />
 </p>
-
-<p align="center">
-  <img src="./assets/madav.png" width="100%" />
-</p>
-
