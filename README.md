@@ -1,29 +1,21 @@
 
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="break the pattern." />
+  <img src="./banner.svg" width="100%" />
 </p>
 
-## 01 / about
+<p align="center">
+  <a href="TU_LINKEDIN">LinkedIn</a> ·
+  <a href="https://github.com/amiinaelha?tab=repositories">Repositories</a>
+</p>
+
+### ✳ about me
 
 ```python
 amina = {
-    "location": "Barcelona, Spain",
-    "education": "AI & Data Science @ La Salle",
-    "interests": [
-        "Artificial Intelligence",
-        "Financial Markets",
-        "Entrepreneurship"
-    ],
-    "currently_exploring": [
-        "Generative AI",
-        "Neural Networks",
-        "Quantitative Finance"
-    ]
+    "based_in": "Barcelona, Spain",
+    "studying": "AI & Data Science",
+    "university": "La Salle — URL",
+    "interests": ["AI", "Finance", "Entrepreneurship"],
+    "focus": ["Generative AI", "Quantitative Finance"]
 }
 ```
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/amina-al-hahaoui-aoulad-taieb-6277b73a6/">LinkedIn</a>
-  &nbsp; / &nbsp;
-  <a href="https://github.com/amiinaelha?tab=repositories">Repositories</a>
-</p>
