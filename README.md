@@ -1,14 +1,14 @@
-
 <p align="center">
   <img src="./banner.svg" width="100%" />
 </p>
 
 <p align="center">
-  <a href="[TU_LINKEDIN](https://www.linkedin.com/in/amina-al-hahaoui-aoulad-taieb-6277b73a6/)">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/">LinkedIn</a>
+  &nbsp; / &nbsp;
   <a href="https://github.com/amiinaelha?tab=repositories">Repositories</a>
 </p>
 
-### ✳ about me
+## 01 / about
 
 ```python
 amina = {
@@ -20,14 +20,27 @@ amina = {
 }
 ```
 
-
-### 02 / projects
+## 02 / projects
 
 <p align="center">
-  <img src="./assets/lsdatasheet.png" width="49%" />
-  <img src="./assets/lastcall.png" width="49%" />
+  <img src="./lsdatasheet.png" width="49%" />
+  <img src="./lastcall.png" width="49%" />
 </p>
 
 <p align="center">
-  <img src="./assets/madav.png" width="49%" />
+  <img src="./madav.png" width="49%" />
+  <img src="./sailtracker.png" width="49%" />
+</p>
+
+## 03 / tech stack
+
+| Languages | AI & Data | Development |
+| :--- | :--- | :--- |
+| `Python` | `Ollama` | `Git` |
+| `Java` | `ChromaDB` | `GitHub` |
+| `C` | `Pandas` | `Bitbucket` |
+| `R` | `Streamlit` | `Linux` |
+
+<p align="center">
+  <img src="./footer.svg" width="100%" />
 </p>
