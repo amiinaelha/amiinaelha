@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="TU_LINKEDIN">LinkedIn</a> ·
+  <a href="[TU_LINKEDIN](https://www.linkedin.com/in/amina-al-hahaoui-aoulad-taieb-6277b73a6/)">LinkedIn</a> ·
   <a href="https://github.com/amiinaelha?tab=repositories">Repositories</a>
 </p>
 
